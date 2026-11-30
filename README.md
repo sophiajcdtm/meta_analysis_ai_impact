@@ -1,6 +1,6 @@
 # A meta-analysis of the differential effect of generative AI on performance in knowledge work
 
-This repository contains the data, code and figures for a meta-analysis of AI x skill interaction effects on worker performance. It is work in progress (TUM School of Management, Chair for Strategy and Organization, with LMU Munich); the manuscript is in preparation. Results are reported in the manuscript, not here.
+This repository contains the data, code and figures for a meta-analysis of AI x skill interaction effects on worker performance.
 
 ## Overview
 
