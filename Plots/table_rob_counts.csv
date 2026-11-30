@@ -1,0 +1,6 @@
+tool,overall_risk,n_effects
+ROBINS-I,Moderate,1
+ROBINS-I,Serious,7
+RoB 2,High,36
+RoB 2,Low,2
+RoB 2,Some concerns,21

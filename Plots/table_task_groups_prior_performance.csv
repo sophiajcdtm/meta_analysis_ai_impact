@@ -1,0 +1,4 @@
+task_group,k_effects,n_studies,r,ci_lb,ci_ub,interval_type,p_moderator_cr2
+analytical,14,7,0.067,0.027,0.107,model-based,0.037
+creative,7,5,0.09,-0.173,0.341,model-based,0.037
+practical,12,5,0.246,0.139,0.348,model-based,0.037

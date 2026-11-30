@@ -1,0 +1,2 @@
+model,I2_total,I2_between_study,I2_within_study,sigma2_between_study,sigma2_within_study,pi95_lb,pi95_ub
+main model (full set),99.3,33.6,65.8,0.009708810516908764,0.019011852235809555,-0.259,0.387

@@ -1,0 +1,68 @@
+study_id;report_id;author;year;domain;bias_tool;overall_risk;rob2_d1;rob2_d1b_timing;rob2_ds;rob2_d2;rob2_d3;rob2_d4;rob2_d5;robins_d1a;robins_d1b;robins_d2;robins_d3;robins_d4;robins_d5;robins_d6;notes
+Alhauli2026;Alhauli_01;Alhauli;2026;Software Development;ROBINS-I;Serious;NA;NA;NA;NA;NA;NA;NA;Serious;NA;Serious;Serious;Moderate;Low;Serious;"Before/after ChatGPT release, no control group; exposure not verified"
+Bastani2025;Bastani_01;Bastani et al.;2025;Educational Setting;RoB2 (cluster);Some concerns;Some concerns;Some concerns;NA;Low;Low;Low;Low;NA;NA;NA;NA;NA;NA;NA;"Classes randomised; balance across classes only in SI"
+Bastani2025;Bastani_02;Bastani et al.;2025;Educational Setting;RoB2 (cluster);Some concerns;Some concerns;Some concerns;NA;Low;Low;Low;Low;NA;NA;NA;NA;NA;NA;NA;
+Bastani2025;Bastani_03;Bastani et al.;2025;Educational Setting;RoB2 (cluster);Some concerns;Some concerns;Some concerns;NA;Low;Low;Low;Low;NA;NA;NA;NA;NA;NA;NA;
+Bastani2025;Bastani_04;Bastani et al.;2025;Educational Setting;RoB2 (cluster);Some concerns;Some concerns;Some concerns;NA;Low;Low;Low;Low;NA;NA;NA;NA;NA;NA;NA;
+ChenChan2025;ChenChan_01;Chen & Chan;2025;Creative Industry;RoB2 (IRPG);Some concerns;Low;NA;NA;Low;Low;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;Analysis not pre-registered
+ChenChan2025;ChenChan_02;Chen & Chan;2025;Creative Industry;RoB2 (IRPG);Some concerns;Low;NA;NA;Low;Low;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Choi2024;Choi_01;Choi, Monahan & Schwarcz;2024;Professional Services;RoB2 (IRPG);High;Some concerns;NA;NA;Some concerns;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;22 of 60 dropped out and were replaced, no split by arm
+Choi2024;Choi_02;Choi, Monahan & Schwarcz;2024;Professional Services;RoB2 (IRPG);High;Some concerns;NA;NA;Some concerns;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Choi2024;Choi_03;Choi, Monahan & Schwarcz;2024;Professional Services;RoB2 (IRPG);High;Some concerns;NA;NA;Some concerns;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Choi2024;Choi_04;Choi, Monahan & Schwarcz;2024;Professional Services;RoB2 (IRPG);High;Some concerns;NA;NA;Some concerns;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+ChoiXie2026;ChoiXie_01;Choi & Xie;2026;Professional Services;RoB2 (IRPG);High;Low;NA;NA;Low;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;Only completers analysed, attrition differs by arm (fn 20)
+ChoiXie2026;ChoiXie_02;Choi & Xie;2026;Professional Services;RoB2 (IRPG);High;Low;NA;NA;Low;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+ChoiXie2026;ChoiXie_03;Choi & Xie;2026;Professional Services;RoB2 (IRPG);High;Low;NA;NA;Low;High;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;Review time self-reported in time buckets
+Daniotti2026;Daniotti_01;Daniotti et al.;2026;Software Development;ROBINS-I;Serious;NA;NA;NA;NA;NA;NA;NA;Serious;NA;Serious;Moderate;Low;Moderate;Low;"Observational; tenure heterogeneity without trend check"
+Hettrich2025;Hettrich_01;Hettrich et al.;2025;Professional Services;RoB2 (IRPG);High;Some concerns;NA;NA;Some concerns;High;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;Dropout not reported by arm
+Hettrich2025;Hettrich_02;Hettrich et al.;2025;Professional Services;RoB2 (IRPG);High;Some concerns;NA;NA;Some concerns;High;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Hettrich2025;Hettrich_03;Hettrich et al.;2025;Professional Services;RoB2 (IRPG);High;Some concerns;NA;NA;Some concerns;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;Objective outcome
+Jezierski2026;Jezierski_01;Jezierski et al.;2026;Professional Services;RoB2 (IRPG);High;Some concerns;NA;NA;Low;High;Low;Low;NA;NA;NA;NA;NA;NA;NA;Half of invited auditors did not take part after assignment
+Jezierski2026;Jezierski_02;Jezierski et al.;2026;Professional Services;RoB2 (IRPG);High;Some concerns;NA;NA;Low;High;Low;Low;NA;NA;NA;NA;NA;NA;NA;
+Jezierski2026;Jezierski_03;Jezierski et al.;2026;Professional Services;RoB2 (IRPG);High;Some concerns;NA;NA;Low;High;Some concerns;Low;NA;NA;NA;NA;NA;NA;NA;Time reconstructed from timestamps after timer failure
+Nakavachara2024;Nakavachara_01;Nakavachara et al.;2024;Educational Setting;RoB2 (crossover);Some concerns;Some concerns;NA;Low;Low;Low;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Order randomised; self-reported grade; not pre-registered"
+Nakavachara2024;Nakavachara_02;Nakavachara et al.;2024;Educational Setting;RoB2 (crossover);Some concerns;Some concerns;NA;Low;Low;Low;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+NoyZhang2023;NoyZhang_01;Noy & Zhang;2023;General Knowledge Work;RoB2 (IRPG);Some concerns;Low;NA;NA;Some concerns;Some concerns;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Control contamination 10 to 20 percent; slope analysis not pre-specified"
+Otis2023;Otis_01;Otis et al.;2023;Business Operations and Management;RoB2 (IRPG);Some concerns;Low;NA;NA;Low;Low;Some concerns;Low;NA;NA;NA;NA;NA;NA;NA;"Self-reported profits; index variant chosen post hoc"
+Roldan2026;Roldan_01;Roldan-Mones;2026;Educational Setting;RoB2 (IRPG);Low;Low;NA;NA;Low;Low;Low;Low;NA;NA;NA;NA;NA;NA;NA;Pre-registered, blind judges, complete data
+Roldan2026;Roldan_02;Roldan-Mones;2026;Educational Setting;RoB2 (IRPG);Low;Low;NA;NA;Low;Low;Low;Low;NA;NA;NA;NA;NA;NA;NA;
+Xu2026;Xu_01;Xu et al.;2026;Software Development;ROBINS-I;Serious;NA;NA;NA;NA;NA;NA;NA;Serious;NA;Moderate;Serious;Moderate;Moderate;Low;"Observational; exposure not verified"
+Xu2026;Xu_02;Xu et al.;2026;Software Development;ROBINS-I;Serious;NA;NA;NA;NA;NA;NA;NA;Serious;NA;Moderate;Serious;Moderate;Moderate;Low;
+Li2025;Li_01;Yongjun et al.;2025;Creative Industry;ROBINS-I;Serious;NA;NA;NA;NA;NA;NA;NA;Serious;NA;Serious;Serious;Moderate;Low;Low;"Observational; experience window includes post period; exposure not verified"
+Li2025;Li_02;Yongjun et al.;2025;Creative Industry;ROBINS-I;Serious;NA;NA;NA;NA;NA;NA;NA;Serious;NA;Serious;Serious;Moderate;Serious;Serious;Additional selection and reporting concerns for this outcome
+Chen2026;Chen2026_01;Chen et al.;2026;Educational Setting;RoB2 (crossover);Some concerns;Low;NA;Some concerns;Low;Low;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Within-subject, carryover possible; not pre-registered"
+Cui2026;Cui_01;Cui et al.;2026;Software Development;RoB2 (cluster);Some concerns;Low;Low;NA;Low;Low;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Team-level randomisation; estimates read from figure; not pre-registered"
+Cui2026;Cui_02;Cui et al.;2026;Software Development;RoB2 (cluster);Some concerns;Low;Low;NA;Low;Low;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Cui2026;Cui_03;Cui et al.;2026;Software Development;RoB2 (cluster);Some concerns;Low;Low;NA;Low;Low;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Cui2026;Cui_04;Cui et al.;2026;Software Development;RoB2 (cluster);Some concerns;Low;Low;NA;Low;Some concerns;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;Build success has outcome-dependent missingness
+Wang2025;Wang_01;Wang et al.;2025;Creative Industry;RoB2 (crossover);High;High;NA;High;Some concerns;Low;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Fixed-order within-subject design; objective count outcome"
+Wang2025;Wang_02;Wang et al.;2025;Creative Industry;RoB2 (crossover);High;High;NA;High;Some concerns;Low;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Wang2025;Wang_03;Wang et al.;2025;Creative Industry;RoB2 (crossover);High;High;NA;High;Some concerns;Low;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Wang2025;Wang_04;Wang et al.;2025;Creative Industry;RoB2 (crossover);High;High;NA;High;Some concerns;Low;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Freeman2024;Freeman_01;Freeman et al.;2024;General Knowledge Work;RoB2 (IRPG);High;Some concerns;NA;NA;Low;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;Per-task missing data, no split by arm
+Freeman2024;Freeman_02;Freeman et al.;2024;General Knowledge Work;RoB2 (IRPG);High;Some concerns;NA;NA;Low;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Freeman2024;Freeman_03;Freeman et al.;2024;General Knowledge Work;RoB2 (IRPG);High;Some concerns;NA;NA;Low;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Freeman2024;Freeman_04;Freeman et al.;2024;General Knowledge Work;RoB2 (IRPG);High;Some concerns;NA;NA;Low;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Mohamed2026;Mohamed_01;Mohamed et al.;2026;Software Development;RoB2 (crossover);High;High;NA;High;Some concerns;High;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Fixed-order within-subject; 5 of 27 excluded"
+Brynjolfsson2025;Brynjolfsson_01;Brynjolfsson, Li & Raymond;2025;Business Operations and Management;ROBINS-I;Moderate;NA;NA;NA;NA;NA;NA;NA;Moderate;NA;Moderate;Low;Low;Moderate;Low;"Observational; staggered rollout with controls"
+Camuffo2026;Camuffo_01;Camuffo et al.;2026;Business Operations and Management;RoB2 (IRPG);Some concerns;Low;NA;NA;Some concerns;Some concerns;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Control only instructed not to use AI; AI text may be recognisable to raters"
+Camuffo2026;Camuffo_02;Camuffo et al.;2026;Business Operations and Management;RoB2 (IRPG);Some concerns;Low;NA;NA;Some concerns;Some concerns;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Chon2026;Chon_01;Chon & Shin;2026;Educational Setting;RoB2 (crossover);High;High;NA;High;Some concerns;Low;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;Fixed-order pre/post design, no control group
+Chon2026;Chon_02;Chon & Shin;2026;Educational Setting;RoB2 (crossover);High;High;NA;High;Some concerns;Low;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Chon2026;Chon_03;Chon & Shin;2026;Educational Setting;RoB2 (crossover);High;High;NA;High;Some concerns;Low;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Chon2026;Chon_04;Chon & Shin;2026;Educational Setting;RoB2 (crossover);High;High;NA;High;Some concerns;Low;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Chon2026;Chon_05;Chon & Shin;2026;Educational Setting;RoB2 (crossover);High;High;NA;High;Some concerns;Low;High;Some concerns;NA;NA;NA;NA;NA;NA;NA;Mechanics score with zero variance in one cell
+DellAcquaCyber2026;DellAcquaCyber_01;Dell'Acqua et al.;2026;Business Operations and Management;RoB2 (IRPG);Some concerns;Low;NA;NA;Some concerns;Low;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Compliance unknown; heterogeneity not pre-specified"
+Kreitmeir2024;Kreitmeir_01;Kreitmeir & Raschky;2024;Software Development;ROBINS-I;Serious;NA;NA;NA;NA;NA;NA;NA;Moderate;NA;Moderate;Serious;Moderate;Low;Low;"Observational (AI ban); exposure not verified"
+Qian2024;Qian_01;Qian & Wexler;2024;Software Development;RoB2 (crossover);Some concerns;Some concerns;NA;Low;Low;Low;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Order randomised; allocation not described; not pre-registered"
+Xiao2025;Xiao_01;Xiao et al.;2025;Educational Setting;RoB2 (crossover);High;High;NA;High;Low;Low;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Fixed-order within-subject; revision of own score"
+Gu2026;Gu_01;Gu et al.;2026;Educational Setting;RoB2 (crossover);High;High;NA;High;Some concerns;Low;High;Some concerns;NA;NA;NA;NA;NA;NA;NA;No randomisation, fixed order, unblinded instructor ratings
+Gu2026;Gu_02;Gu et al.;2026;Educational Setting;RoB2 (crossover);High;High;NA;High;Some concerns;Low;High;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Peng2023;Peng_01;Peng et al.;2023;Software Development;RoB2 (IRPG);High;Some concerns;NA;NA;Some concerns;High;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;Non-installers excluded, missing outcomes
+Schoenegger2025;Schoenegger_01;Schoenegger et al.;2025;General Knowledge Work;RoB2 (IRPG);High;Some concerns;NA;NA;High;Low;Low;Low;NA;NA;NA;NA;NA;NA;NA;161 of 1,152 excluded for non-engagement, no ITT
+Tukachinsky2026;Tukachinsky_01;Tukachinsky Forster et al.;2026;Educational Setting;RoB2 (crossover);High;Some concerns;NA;Low;High;Some concerns;Low;Some concerns;NA;NA;NA;NA;NA;NA;NA;Non-compliers excluded, no ITT
+Tukachinsky2026;Tukachinsky_02;Tukachinsky Forster et al.;2026;Educational Setting;RoB2 (crossover);High;Some concerns;NA;Low;High;Some concerns;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;Human-coded quality score
+Wiles2026;Wiles_01;Wiles et al.;2026;Business and General Knowledge Work;RoB2 (IRPG);High;Low;NA;NA;Some concerns;High;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Wiles2026;Wiles_02;Wiles et al.;2026;Business and General Knowledge Work;RoB2 (IRPG);Some concerns;Low;NA;NA;Some concerns;Some concerns;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Wiles2026;Wiles_03;Wiles et al.;2026;Business and General Knowledge Work;RoB2 (IRPG);Some concerns;Low;NA;NA;Some concerns;Some concerns;Some concerns;Some concerns;NA;NA;NA;NA;NA;NA;NA;
+Brott2026;Brott_01;Brott;2026;Educational Setting;RoB2 (crossover);High;High;NA;High;Some concerns;Low;High;Some concerns;NA;NA;NA;NA;NA;NA;NA;"Fixed-order within-subject design (own plan first, then ChatGPT plan), no control group; effect from author-provided data"

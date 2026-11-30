@@ -1,0 +1,11 @@
+analysis,k_effects,n_studies,r,ci_lb,ci_ub,p_cr2
+"main (three-level, CR2)",67,32,0.072,0.015,0.128,0.015
+"two-level, study-aggregated (rho = 0.5)",32,32,0.068,0.018,0.119,0.008
+df from observations,67,32,0.067,0.012,0.121,0.018
+UWLS+3,67,32,0.014,-0.004,0.033,0.138
+RE_ss,67,32,0.067,0.025,0.11,0.002
+without influential effects,65,31,0.054,0.007,0.1,0.025
+without largest studies,62,28,0.062,0.009,0.113,0.023
+without exposure effects,61,28,0.057,0.005,0.109,0.034
+experiments only,59,26,0.059,0.002,0.117,0.044
+leave-one-study-out (min r; min and max of the estimates),NA,32,0.054,0.054,0.083,NA

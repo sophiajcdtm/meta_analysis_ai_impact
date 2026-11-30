@@ -1,0 +1,32 @@
+variable,level,k_effects,k_studies
+design,RCT,40,17
+design,field experiment,6,3
+design,lab,13,6
+design,observational,8,6
+setting,field,37,18
+setting,lab,30,14
+domain,Business and General Knowledge Work,14,8
+domain,Creative Industry,8,3
+domain,Educational Setting,20,9
+domain,Professional Services,13,4
+domain,Software Development,12,8
+outcome_type,quality,45,24
+outcome_type,quantity,12,8
+outcome_type,speed,10,6
+skill_type,continuous,19,8
+skill_type,median split,19,10
+skill_type,quantile,3,2
+skill_type,sampled groups,26,12
+skill_operationalization,Prior experience,34,17
+skill_operationalization,Prior performance,33,15
+publication_status,preprint,15,7
+publication_status,published,52,25
+bias_assessment,ROBINS-I,8,6
+bias_assessment,RoB 2,59,26
+skill_pretreatment,no,1,1
+skill_pretreatment,yes,66,31
+extraction_route,coefficient,34,15
+extraction_route,p-value,9,3
+extraction_route,raw data,5,2
+extraction_route,subgroups,13,8
+extraction_route,test statistic,6,4

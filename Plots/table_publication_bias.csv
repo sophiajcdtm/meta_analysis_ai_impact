@@ -1,0 +1,3 @@
+test,estimate,se,p_value,note
+"multilevel Egger test (slope on sqrt of sampling variance, CR2)",0.2245,0.5069,0.664,"three-level model, study nesting kept"
+rank correlation test (Kendall's tau),0.0238,NA,0.778,"treats the effect sizes as independent, study nesting not used"
